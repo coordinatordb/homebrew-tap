@@ -19,7 +19,7 @@ jobs:
 
     steps:
       - name: Checkout tap
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Homebrew (Linux)
         if: runner.os == 'Linux'

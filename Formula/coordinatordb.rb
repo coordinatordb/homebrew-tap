@@ -5,7 +5,7 @@ class Coordinatordb < Formula
   license "Elastic-2.0"
 
   livecheck do
-    url "https://github.com/coordinatordb/coordinatordb"
+    url :stable
     strategy :github_latest
   end
 
