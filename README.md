@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://coordinatordb.com"><img src="https://img.shields.io/badge/docs-coordinatordb.com-0A66C2?style=flat-square" alt="Documentation"></a>
   <a href="https://github.com/coordinatordb/coordinatordb/releases"><img src="https://img.shields.io/github/v/release/coordinatordb/coordinatordb?style=flat-square&display_name=tag" alt="Latest Release"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/tap%20license-Apache%202.0-2EA043?style=flat-square" alt="Apache 2.0 License"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Elastic%202.0-0A66C2?style=flat-square" alt="Elastic License 2.0"></a>
 </p>
 
 Official [Homebrew](https://brew.sh/) tap for installing **CoordinatorDB** (`coordinator-db`) on macOS (Apple Silicon & Intel) and Linux (`x86_64` & `ARM64`, `glibc 2.28+`).
@@ -93,4 +93,4 @@ brew untap coordinatordb/tap
 - **Documentation**: [coordinatordb.com/docs](https://coordinatordb.com/docs/overview)
 - **Installation Guide**: [coordinatordb.com/docs/get-started/installation](https://coordinatordb.com/docs/get-started/installation)
 - **Agent Skills**: [github.com/coordinatordb/agent-skills](https://github.com/coordinatordb/agent-skills)
-- **Tap Repository License**: [Apache License 2.0](LICENSE)
+- **Tap Repository License**: [Elastic License 2.0 (ELv2)](LICENSE)
