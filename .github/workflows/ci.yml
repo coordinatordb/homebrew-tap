@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    name: Validate (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, ubuntu-24.04]
+
+    env:
+      HOMEBREW_NO_AUTO_UPDATE: "1"
+
+    steps:
+      - name: Checkout tap
+        uses: actions/checkout@v4
+
+      - name: Set up Homebrew (Linux)
+        if: runner.os == 'Linux'
+        run: |
+          echo "/home/linuxbrew/.linuxbrew/bin" >> "$GITHUB_PATH"
+          echo "/home/linuxbrew/.linuxbrew/sbin" >> "$GITHUB_PATH"
+
+      - name: Link and trust tap in Homebrew
+        run: |
+          TAP_DIR="$(brew --repository)/Library/Taps/coordinatordb/homebrew-tap"
+          mkdir -p "$(dirname "$TAP_DIR")"
+          rm -rf "$TAP_DIR"
+          ln -s "$GITHUB_WORKSPACE" "$TAP_DIR"
+          if brew trust --help >/dev/null 2>&1; then
+            brew trust coordinatordb/tap
+          fi
+
+      - name: Check formula style
+        run: brew style coordinatordb/tap
+
+      - name: Audit formula
+        run: brew audit --strict coordinatordb/tap/coordinatordb
+
+      - name: Install and test formula
+        run: |
+          brew install --verbose coordinatordb/tap/coordinatordb
+          brew test --verbose coordinatordb/tap/coordinatordb
+          brew uninstall coordinatordb/tap/coordinatordb
