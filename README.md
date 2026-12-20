@@ -92,5 +92,7 @@ brew untap coordinatordb/tap
 - **Database Repository**: [github.com/coordinatordb/coordinatordb](https://github.com/coordinatordb/coordinatordb) ([Elastic License 2.0](https://github.com/coordinatordb/coordinatordb/blob/main/LICENSE))
 - **Documentation**: [coordinatordb.com/docs](https://coordinatordb.com/docs/overview)
 - **Installation Guide**: [coordinatordb.com/docs/get-started/installation](https://coordinatordb.com/docs/get-started/installation)
+- **Go Client**: [github.com/coordinatordb/coordinatordb-go](https://github.com/coordinatordb/coordinatordb-go)
+- **JDBC Driver**: [github.com/coordinatordb/coordinatordb-jdbc](https://github.com/coordinatordb/coordinatordb-jdbc)
 - **Agent Skills**: [github.com/coordinatordb/agent-skills](https://github.com/coordinatordb/agent-skills)
 - **Tap Repository License**: [Elastic License 2.0 (ELv2)](LICENSE)
