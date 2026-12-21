@@ -7,7 +7,7 @@
 </p>
 
 <h3 align="center">
-  Official Homebrew Tap for CoordinatorDB
+  Homebrew Tap for CoordinatorDB
 </h3>
 
 <p align="center">
@@ -16,7 +16,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Elastic%202.0-0A66C2?style=flat-square" alt="Elastic License 2.0"></a>
 </p>
 
-Official [Homebrew](https://brew.sh/) tap for installing **CoordinatorDB** (`coordinator-db`) on macOS (Apple Silicon & Intel) and Linux (`x86_64` & `ARM64`, `glibc 2.28+`).
+[Homebrew](https://brew.sh/) tap for installing **CoordinatorDB** (`coordinator-db`) on macOS (Apple Silicon & Intel) and Linux (`x86_64` & `ARM64`, `glibc 2.28+`).
 
 ## Install
 
