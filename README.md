@@ -16,7 +16,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Elastic%202.0-0A66C2?style=flat-square" alt="Elastic License 2.0"></a>
 </p>
 
-[Homebrew](https://brew.sh/) tap for installing **CoordinatorDB** (`coordinator-db`) on macOS (Apple Silicon & Intel) and Linux (`x86_64` & `ARM64`, `glibc 2.28+`).
+[Homebrew](https://brew.sh/) tap for installing **CoordinatorDB** (`coordinatordb`) on macOS (Apple Silicon & Intel) and Linux (`x86_64` & `ARM64`, `glibc 2.28+`).
 
 ## Install
 
@@ -27,7 +27,7 @@ brew install coordinatordb/tap/coordinatordb
 Verify the installation:
 
 ```bash
-coordinator-db --version
+coordinatordb --version
 ```
 
 ## Run CoordinatorDB
@@ -35,7 +35,7 @@ coordinator-db --version
 ### Foreground Server
 
 ```bash
-coordinator-db serve --path ./my-db
+coordinatordb serve --path ./my-db
 ```
 
 ### Background Service (`brew services`)
@@ -55,7 +55,7 @@ Logs are written to `$(brew --prefix)/var/log/coordinatordb.log` and `$(brew --p
 Open the interactive SQL console:
 
 ```bash
-coordinator-db client
+coordinatordb client
 ```
 
 Or open the built-in Browser Playground at `http://127.0.0.1:24702/play`, or query over HTTP:
