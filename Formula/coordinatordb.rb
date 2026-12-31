@@ -10,25 +10,25 @@ class Coordinatordb < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/coordinatordb/coordinatordb/releases/download/0.1.47/coordinatordb-aarch64-apple-darwin.tar.gz"
-      sha256 "e4650de5b2864fb3aed9fcdaf1ad4fa6bedb0dc77869991d8d897443a7bb13d6"
+      url "https://github.com/coordinatordb/coordinatordb/releases/download/0.1.49/coordinatordb-aarch64-apple-darwin.tar.gz"
+      sha256 "d0baec79cf87bd0cf5c5307f6670d5203545ff4972e1453f17854481d5352db4"
     end
 
     on_intel do
-      url "https://github.com/coordinatordb/coordinatordb/releases/download/0.1.47/coordinatordb-x86_64-apple-darwin.tar.gz"
-      sha256 "8ca85e48d9b5214d582ff94c75cc2c1e4e75e9f0abc08d4826352f96a353efd9"
+      url "https://github.com/coordinatordb/coordinatordb/releases/download/0.1.49/coordinatordb-x86_64-apple-darwin.tar.gz"
+      sha256 "f797842e3a351b33d957bfcd6815af81cd3442f29df74382a0d7632c4b9fe125"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/coordinatordb/coordinatordb/releases/download/0.1.47/coordinatordb-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "3e52112202b42cbc7b2565c0b400aae11db55c053ff8593a22a66afc1a3b464a"
+      url "https://github.com/coordinatordb/coordinatordb/releases/download/0.1.49/coordinatordb-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "5ad8d40696438df7fa95f90907810a059fcabca5d719f5252a2d5a4290177797"
     end
 
     on_intel do
-      url "https://github.com/coordinatordb/coordinatordb/releases/download/0.1.47/coordinatordb-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "502b973b6b3ae667260487455605bb8fb440f31add8b1992a9ce13c80b127a61"
+      url "https://github.com/coordinatordb/coordinatordb/releases/download/0.1.49/coordinatordb-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8bdd9c26913c8823c605d948b81af07aeda8d99fdba11bb051ccff09f10b54f6"
     end
   end
 
